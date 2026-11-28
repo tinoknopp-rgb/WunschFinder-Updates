@@ -1,0 +1,16 @@
+{
+  "beschreibung": "Findet in deinen Chats, was sich deine Liebsten wünschen – mit Datum, App und Kauf-/Laden-Links.",
+  "tester_text": "Bitte besonders die Suche nach Wünschen zu Geburtstag, Hochzeitstag und Weihnachten testen.",
+  "links": [
+    {
+      "name": "📘 Anleitung",
+      "url": "https://github.com/tinoknopp-rgb/WunschFinder-Updates#readme",
+      "info": "Download und Updates"
+    },
+    {
+      "name": "📜 Alle Versionen",
+      "url": "https://github.com/tinoknopp-rgb/WunschFinder-Updates/releases",
+      "info": "Ältere Versionen"
+    }
+  ]
+}
